@@ -115,7 +115,7 @@ class LinksResolve(unittest.TestCase):
 
     def test_the_checker_reports_a_missing_target(self):
         # a link to a folder that was renamed away must be reported / un enlace a una carpeta renombrada se reporta
-        found = broken_links("README.md", "See [x](Lesson%20Plans%20%28CODEX%29/README.md).")
+        found = broken_links("README.md", "See [x](Lesson%20Plans%20%28old%20name%29/README.md).")
         self.assertEqual(len(found), 1)
 
     def test_the_checker_ignores_external_anchor_and_code_links(self):
