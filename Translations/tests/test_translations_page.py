@@ -28,8 +28,8 @@ class GeneratedPage(unittest.TestCase):
         """Protects: the page keeps its heading right after the header."""
         self.assertEqual(TEXT.splitlines()[1], "# Translations")
 
-    def test_header_points_to_no_private_place(self):
-        """Protects: the header carries no pointer to a private place."""
+    def test_header_names_no_outside_source(self):
+        """Protects: the header names no outside source."""
         self.assertNotIn("private", TEXT.splitlines()[0].lower())
 
     def test_no_ticket_ids_or_decision_numbers(self):
