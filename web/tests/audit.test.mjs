@@ -1,5 +1,6 @@
 // EN: Check public audit behavior against synthetic input. ES: Comprueba la auditoría con entradas sintéticas.
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 import { analyzeTickets, normalizeTipUrl, normalizeBackUrl, chooseTheme } from "../audit.mjs";
 
@@ -85,4 +86,12 @@ test("refuses a back link that hides a script scheme behind control characters",
   const failures = hidden.filter(value => normalizeBackUrl(value) !== null);
   assert.deepEqual(failures, []);
   assert.equal(normalizeBackUrl("../../lab.html#housekeeping"), "../../lab.html#housekeeping");
+});
+
+// EN: The page must declare an icon so browsers do not request a missing /favicon.ico (a console error in the preview).
+// ES: La página debe declarar un icono para que el navegador no pida un /favicon.ico inexistente.
+// Docs: web/README.md. Catalog: docs/doc-ownership.yaml.
+test("index declares an inline icon so no favicon request fails", () => {
+  const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  assert.match(html, /<link[^>]+rel="icon"[^>]+href="data:/);
 });
