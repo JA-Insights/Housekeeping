@@ -80,7 +80,7 @@ test("reads the host site's saved theme safely", () => {
   assert.equal(chooseTheme("k", () => { throw new Error("blocked"); }), null);
 });
 
-// Protects: a browser strips tabs and newlines inside a URL, so "java<TAB>script:" must be refused like "javascript:" (skeptic S04 finding on this branch).
+// Protects: a browser strips tabs and newlines inside a URL, so "java<TAB>script:" must be refused like "javascript:".
 test("refuses a back link that hides a script scheme behind control characters", () => {
   const hidden = ["java\tscript:alert(1)", "java\nscript:alert(1)", "java\rscript:alert(1)", "\tjavascript:alert(1)", "a b.html", "ok.html\n", "a\u0000b", "a\u007fb"];
   const failures = hidden.filter(value => normalizeBackUrl(value) !== null);
