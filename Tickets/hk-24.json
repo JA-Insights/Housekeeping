@@ -1,0 +1,29 @@
+{
+  "id": "hk-24",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "documentation",
+  "owner_role": "onboarding maintainer",
+  "depends_on": [
+    "hk-23"
+  ],
+  "guide": "../Onboarding/README.md",
+  "title": {
+    "en": "Ship an OS quickstart and FAQ kit",
+    "es": "Entrega inicio rápido y FAQ por sistema"
+  },
+  "outcome": {
+    "en": "Provide a starter folder per supported OS with install, verify, first change and recovery.",
+    "es": "Prepara una carpeta por sistema con instalación, prueba, primer cambio y recuperación."
+  },
+  "acceptance": [
+    {
+      "en": "Follow each guide from a fresh environment and record versions, result, duration and support status.",
+      "es": "Sigue las guías en entornos nuevos y registra versiones, resultado, duración y compatibilidad."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Follow each guide from a fresh environment and record versions, result, duration and support status.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Sigue las guías en entornos nuevos y registra versiones, resultado, duración y compatibilidad."
+  }
+}

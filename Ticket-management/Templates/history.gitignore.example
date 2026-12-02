@@ -1,0 +1,5 @@
+# EN: These directories contain live history and derived runtime artifacts.
+# ES: Estos directorios guardan historial activo y artefactos derivados.
+/.ticket-history/
+/ticket-history/.cache/
+/ticket-history/unreviewed-exports/

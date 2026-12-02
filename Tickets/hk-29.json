@@ -1,0 +1,29 @@
+{
+  "id": "hk-29",
+  "status": "proposed",
+  "priority": "low",
+  "area": "naming",
+  "owner_role": "sports project owner",
+  "depends_on": [
+    "hk-01"
+  ],
+  "guide": "../Structure/Sports-naming.md",
+  "title": {
+    "en": "Choose a sports analytics name",
+    "es": "Elige un nombre de análisis deportivo"
+  },
+  "outcome": {
+    "en": "Review a pun shortlist and retain stable identifiers and prior names as aliases.",
+    "es": "Revisa nombres con juego de palabras y conserva IDs y nombres anteriores como alias."
+  },
+  "acceptance": [
+    {
+      "en": "Confirm searchability, name availability, stable issue IDs and redirects before changing paths.",
+      "es": "Comprueba búsqueda, disponibilidad, IDs y redirecciones antes de cambiar rutas."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Confirm searchability, name availability, stable issue IDs and redirects before changing paths.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Comprueba búsqueda, disponibilidad, IDs y redirecciones antes de cambiar rutas."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "hk-16",
+  "status": "proposed",
+  "priority": "high",
+  "area": "skills",
+  "owner_role": "standards maintainer",
+  "depends_on": [],
+  "guide": "../Skills/README.md",
+  "title": {
+    "en": "Resolve duplicate skill sources",
+    "es": "Resuelve fuentes de habilidades duplicadas"
+  },
+  "outcome": {
+    "en": "Choose one editable source for every duplicate, documenting approved variants as separate identities.",
+    "es": "Elige una fuente editable por duplicado y registra variantes aprobadas con su propio ID."
+  },
+  "acceptance": [
+    {
+      "en": "Run the existing duplicate and install checks, then resolve every alias without a second canonical body.",
+      "es": "Ejecuta controles de duplicados e instalación y resuelve los alias sin otra fuente canónica."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Run the existing duplicate and install checks, then resolve every alias without a second canonical body.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Ejecuta controles de duplicados e instalación y resuelve los alias sin otra fuente canónica."
+  }
+}

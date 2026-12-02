@@ -1,0 +1,30 @@
+{
+  "id": "hk-12",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "structure",
+  "owner_role": "product maintainer",
+  "depends_on": [
+    "hk-02",
+    "hk-06"
+  ],
+  "guide": "../Structure/README.md",
+  "title": {
+    "en": "Make the data-backed product independent",
+    "es": "Independiza el producto con datos"
+  },
+  "outcome": {
+    "en": "Preserve code and fixtures while replacing parent-based data and tooling assumptions.",
+    "es": "Conserva código y muestras y elimina dependencias de datos y herramientas del padre."
+  },
+  "acceptance": [
+    {
+      "en": "Start the product with fixture storage and run a smoke test without an umbrella checkout.",
+      "es": "Inicia el producto con muestras y ejecuta la prueba básica sin el espacio superior."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Start the product with fixture storage and run a smoke test without an umbrella checkout.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Inicia el producto con muestras y ejecuta la prueba básica sin el espacio superior."
+  }
+}

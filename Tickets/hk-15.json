@@ -1,0 +1,30 @@
+{
+  "id": "hk-15",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "structure",
+  "owner_role": "operations maintainer",
+  "depends_on": [
+    "hk-03",
+    "hk-07"
+  ],
+  "guide": "../Structure/README.md",
+  "title": {
+    "en": "Give metrics and brand assets owners",
+    "es": "Asigna responsables a métricas y marca"
+  },
+  "outcome": {
+    "en": "Separate generated metrics, durable run receipts and shared brand references into owned locations.",
+    "es": "Separa métricas generadas, comprobantes y referencias de marca en ubicaciones administradas."
+  },
+  "acceptance": [
+    {
+      "en": "Reproduce one ledger query and render one product asset using the new ownership pointers.",
+      "es": "Reproduce una consulta y renderiza un recurso con las nuevas referencias."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Reproduce one ledger query and render one product asset using the new ownership pointers.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Reproduce una consulta y renderiza un recurso con las nuevas referencias."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "hk-22",
+  "status": "proposed",
+  "priority": "high",
+  "area": "drift",
+  "owner_role": "quality maintainer",
+  "depends_on": [
+    "hk-17"
+  ],
+  "guide": "../Skills/Drift-controls.md",
+  "title": {
+    "en": "Schedule and own drift checks",
+    "es": "Programa y asigna controles de desviación"
+  },
+  "outcome": {
+    "en": "Combine change, session, scheduled and release gates with tickets, severities and expiry.",
+    "es": "Combina controles por cambio, sesión, calendario y versión con tickets, gravedad y vencimiento."
+  },
+  "acceptance": [
+    {
+      "en": "Inject a stale alias, broken link and stale locale in fixtures. Verify their owners and repair receipts.",
+      "es": "Introduce alias obsoleto, enlace roto e idioma atrasado en muestras. Verifica responsables y correcciones."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Inject a stale alias, broken link and stale locale in fixtures. Verify their owners and repair receipts.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Introduce alias obsoleto, enlace roto e idioma atrasado en muestras. Verifica responsables y correcciones."
+  }
+}

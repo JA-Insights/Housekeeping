@@ -1,0 +1,29 @@
+{
+  "id": "hk-26",
+  "status": "proposed",
+  "priority": "high",
+  "area": "translation",
+  "owner_role": "translation lead",
+  "depends_on": [
+    "hk-25"
+  ],
+  "guide": "../Translations/Employee-brief.md",
+  "title": {
+    "en": "Run the employee translation pilot",
+    "es": "Ejecuta el piloto de traducción"
+  },
+  "outcome": {
+    "en": "Translate a README, OS guide, comment module and authorized historical sidecar.",
+    "es": "Traduce un README, guía, módulo de comentarios y documento histórico paralelo autorizado."
+  },
+  "acceptance": [
+    {
+      "en": "Get linguistic and technical signoff and run commands in both locales against the pinned revision.",
+      "es": "Obtén aprobación lingüística y técnica y ejecuta comandos en los dos idiomas."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Get linguistic and technical signoff and run commands in both locales against the pinned revision.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Obtén aprobación lingüística y técnica y ejecuta comandos en los dos idiomas."
+  }
+}

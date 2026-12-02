@@ -1,0 +1,30 @@
+{
+  "id": "hk-10",
+  "status": "proposed",
+  "priority": "high",
+  "area": "structure",
+  "owner_role": "method product owner",
+  "depends_on": [
+    "hk-01",
+    "hk-09"
+  ],
+  "guide": "../Structure/README.md",
+  "title": {
+    "en": "Establish the method product folder",
+    "es": "Establece la carpeta del producto de método"
+  },
+  "outcome": {
+    "en": "Reconcile capability docs, analysis, cases and private evidence under one product and method owner.",
+    "es": "Concilia documentación, análisis, casos y evidencia privada bajo un responsable."
+  },
+  "acceptance": [
+    {
+      "en": "Follow one synthetic case from its product overview to the method and check; verify raw evidence is outside source.",
+      "es": "Sigue un caso sintético hasta el método y verifica que la evidencia original quede fuera del código."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Follow one synthetic case from its product overview to the method and check; verify raw evidence is outside source.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Sigue un caso sintético hasta el método y verifica que la evidencia original quede fuera del código."
+  }
+}

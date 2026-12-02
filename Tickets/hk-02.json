@@ -1,0 +1,29 @@
+{
+  "id": "hk-02",
+  "status": "proposed",
+  "priority": "high",
+  "area": "structure",
+  "owner_role": "operations maintainer",
+  "depends_on": [
+    "hk-01"
+  ],
+  "guide": "../Structure/README.md",
+  "title": {
+    "en": "Rehearse preserving umbrella Git history",
+    "es": "Ensaya conservar el historial de la raíz"
+  },
+  "outcome": {
+    "en": "Snapshot local refs, divergence, dirty work, gitlinks and unpublished child commits before any cutover.",
+    "es": "Captura referencias, divergencia, cambios, submódulos y commits locales antes del traslado."
+  },
+  "acceptance": [
+    {
+      "en": "Restore each clone from backup and compare refs, worktree states and expected remote against the inventory.",
+      "es": "Restaura los clones y compara referencias, cambios y remotos con el inventario."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Restore each clone from backup and compare refs, worktree states and expected remote against the inventory.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Restaura los clones y compara referencias, cambios y remotos con el inventario."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "hk-17",
+  "status": "proposed",
+  "priority": "high",
+  "area": "skills",
+  "owner_role": "catalog steward",
+  "depends_on": [
+    "hk-16"
+  ],
+  "guide": "../Skills/README.md",
+  "title": {
+    "en": "Pin the master skills catalog",
+    "es": "Fija el catálogo maestro de habilidades"
+  },
+  "outcome": {
+    "en": "Version IDs, owners, triggers, pairs, applicability, variants, digest and distribution tier.",
+    "es": "Versiona IDs, responsables, activadores, parejas, aplicabilidad, variantes, sumas y edición."
+  },
+  "acceptance": [
+    {
+      "en": "Generate human and install manifests, compare results twice and prove owner and alias uniqueness.",
+      "es": "Genera manifiestos, compara dos ejecuciones y comprueba unicidad de responsables y alias."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Generate human and install manifests, compare results twice and prove owner and alias uniqueness.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Genera manifiestos, compara dos ejecuciones y comprueba unicidad de responsables y alias."
+  }
+}

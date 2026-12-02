@@ -1,0 +1,46 @@
+[
+  {
+    "id": "external-data",
+    "locale": "en",
+    "topic": "data",
+    "audience": "public",
+    "state": "published",
+    "title": "Locate external data",
+    "summary": "Open the configured external data folder and run a sample check before reading live inputs.",
+    "keywords": ["data directory", "storage boundary"],
+    "citation": {"label": "Fixture guide · Data folder", "href": "/lessons/external-data#location", "revision": "fixture-v1"}
+  },
+  {
+    "id": "external-data",
+    "locale": "es",
+    "topic": "data",
+    "audience": "public",
+    "state": "published",
+    "title": "Ubica los datos externos",
+    "summary": "Abre la carpeta de datos externos configurada y verifica una muestra antes de leer datos reales.",
+    "keywords": ["carpeta de datos", "límite de almacenamiento"],
+    "citation": {"label": "Guía de ejemplo · Carpeta de datos", "href": "/es/lecciones/datos-externos#ubicacion", "revision": "fixture-v1"}
+  },
+  {
+    "id": "ticket-history",
+    "locale": "en",
+    "topic": "tickets",
+    "audience": "public",
+    "state": "published",
+    "title": "Read the ticket history",
+    "summary": "Open the ticket and find its actor, transition, and timestamp in chronological order.",
+    "keywords": ["work log", "status events"],
+    "citation": {"label": "Fixture guide · History", "href": "/lessons/ticket-history#events", "revision": "fixture-v1"}
+  },
+  {
+    "id": "ticket-history",
+    "locale": "es",
+    "topic": "tickets",
+    "audience": "public",
+    "state": "published",
+    "title": "Lee el historial de tickets",
+    "summary": "Abre el ticket y busca quién cambió su estado y cuándo en orden cronológico.",
+    "keywords": ["registro de trabajo", "eventos de estado"],
+    "citation": {"label": "Guía de ejemplo · Historial", "href": "/es/lecciones/historial#eventos", "revision": "fixture-v1"}
+  }
+]

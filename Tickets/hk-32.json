@@ -1,0 +1,31 @@
+{
+  "id": "hk-32",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "structure",
+  "owner_role": "workflow tool maintainer",
+  "depends_on": [
+    "hk-02",
+    "hk-03",
+    "hk-24"
+  ],
+  "guide": "../Structure/README.md",
+  "title": {
+    "en": "Verify the workflow engine boundary",
+    "es": "Verifica el límite del motor operativo"
+  },
+  "outcome": {
+    "en": "Keep the engine independently clonable and the private store as a configured dependency.",
+    "es": "Mantén el motor clonable y el almacén privado como dependencia configurada."
+  },
+  "acceptance": [
+    {
+      "en": "Start the engine from a clean clone with a synthetic store and rehearse the Windows case-only display change.",
+      "es": "Inicia el motor en un clon limpio con datos sintéticos y ensaya el cambio de mayúsculas en Windows."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Start the engine from a clean clone with a synthetic store and rehearse the Windows case-only display change.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Inicia el motor en un clon limpio con datos sintéticos y ensaya el cambio de mayúsculas en Windows."
+  }
+}

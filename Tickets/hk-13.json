@@ -1,0 +1,30 @@
+{
+  "id": "hk-13",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "structure",
+  "owner_role": "creative maintainer",
+  "depends_on": [
+    "hk-02",
+    "hk-05"
+  ],
+  "guide": "../Documentation/README.md",
+  "title": {
+    "en": "Clarify the creative project sources",
+    "es": "Aclara las fuentes del proyecto creativo"
+  },
+  "outcome": {
+    "en": "Separate authoritative drafts, generated maps and recorded exports.",
+    "es": "Distingue borradores vigentes, mapas generados y exportaciones guardadas."
+  },
+  "acceptance": [
+    {
+      "en": "Trace a synthetic scene to its active ID and regenerate an identical map from the same source.",
+      "es": "Sigue una escena sintética hasta su ID y regenera el mismo mapa desde la fuente."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Trace a synthetic scene to its active ID and regenerate an identical map from the same source.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Sigue una escena sintética hasta su ID y regenera el mismo mapa desde la fuente."
+  }
+}

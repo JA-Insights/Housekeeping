@@ -1,0 +1,29 @@
+{
+  "id": "hk-04",
+  "status": "proposed",
+  "priority": "high",
+  "area": "structure",
+  "owner_role": "Workflow maintainer",
+  "depends_on": [
+    "hk-03"
+  ],
+  "guide": "../Ticket-management/History.md",
+  "title": {
+    "en": "Reconcile local ticket runtime state",
+    "es": "Concilia el estado local de tickets"
+  },
+  "outcome": {
+    "en": "Preserve pending changes and recovery data while rebuilding disposable indexes outside source.",
+    "es": "Conserva cambios pendientes y recuperación al reconstruir índices fuera del código."
+  },
+  "acceptance": [
+    {
+      "en": "Rebuild search and replay approved pending records in a copy. Compare results and verify a single writer.",
+      "es": "Reconstruye la búsqueda y reproduce pendientes aprobados en una copia. Comprueba un solo escritor."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Rebuild search and replay approved pending records in a copy. Compare results and verify a single writer.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Reconstruye la búsqueda y reproduce pendientes aprobados en una copia. Comprueba un solo escritor."
+  }
+}

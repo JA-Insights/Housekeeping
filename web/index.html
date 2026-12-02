@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review a ticket export for duplicate work, broken links, and dependencies.">
+  <title>Housekeeping · Ticket review</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 rx=%273%27 fill=%27%23256%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <header class="shell top">
+    <a class="home" href="./" aria-label="Housekeeping">Housekeeping</a>
+    <div class="nav">
+      <a id="back" hidden data-copy="back">Back to the site</a>
+      <a id="tip" hidden rel="noopener noreferrer" data-copy="tip">Leave a tip</a>
+      <button id="language" type="button" lang="es">Español</button>
+    </div>
+  </header>
+  <main class="shell">
+    <h1 data-copy="title">Tidy up your ticket backlog.</h1>
+    <p class="lede" data-copy="intro">Find overlapping work, broken links and dependency loops before you file another ticket.</p>
+    <section class="workbench" aria-labelledby="input-heading">
+      <div class="input-pane">
+        <h2 id="input-heading" data-copy="input">Ticket export</h2>
+        <p id="format" class="hint" data-copy="format">Paste a JSON array with an ID and title per ticket, or open a local JSON file.</p>
+        <label class="sr-only" for="source" data-copy="json">Ticket JSON</label>
+        <textarea id="source" rows="13" spellcheck="false" aria-describedby="format"></textarea>
+        <div class="actions">
+          <button id="check" type="button" class="primary" data-copy="check">Review tickets</button>
+          <button id="sample" type="button" data-copy="sample">Try an example</button>
+          <button id="open" type="button" data-copy="open">Open JSON</button>
+          <input id="file" type="file" accept=".json,application/json" hidden>
+        </div>
+      </div>
+      <div class="results-pane">
+        <div class="results-head">
+          <h2 data-copy="results">Findings</h2>
+          <button id="download" type="button" hidden data-copy="download">Export findings</button>
+        </div>
+        <p id="result-status" role="status" aria-live="polite" data-copy="empty">Run a review to see suggested actions here.</p>
+        <ul id="findings"></ul>
+      </div>
+    </section>
+    <footer>
+      <p data-copy="privacy">The review runs in your browser. Housekeeping does not upload your ticket data.</p>
+    </footer>
+  </main>
+</body>
+</html>

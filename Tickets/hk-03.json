@@ -1,0 +1,29 @@
+{
+  "id": "hk-03",
+  "status": "proposed",
+  "priority": "high",
+  "area": "structure",
+  "owner_role": "History store owner",
+  "depends_on": [
+    "hk-02"
+  ],
+  "guide": "../Ticket-management/History.md",
+  "title": {
+    "en": "Preserve existing ticket history during migration",
+    "es": "Conserva el historial de tickets en el traslado"
+  },
+  "outcome": {
+    "en": "Move tickets, expected profiles, events, tracks, assets and config under one private operational owner.",
+    "es": "Agrupa tickets, perfiles, eventos, reglas, recursos y configuración bajo un responsable privado."
+  },
+  "acceptance": [
+    {
+      "en": "Compare ticket IDs, event chain coverage, board/search output and one test write using an explicit home.",
+      "es": "Compara IDs, cadenas de eventos, búsqueda y una escritura de prueba con un home explícito."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Compare ticket IDs, event chain coverage, board/search output and one test write using an explicit home.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Compara IDs, cadenas de eventos, búsqueda y una escritura de prueba con un home explícito."
+  }
+}

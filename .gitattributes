@@ -1,0 +1,3 @@
+# EN: Keep text review artifacts portable across operating systems.
+# ES: Mantén portables los archivos de revisión entre sistemas.
+* text=auto eol=lf
