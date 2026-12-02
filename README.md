@@ -15,7 +15,7 @@ Start with the [32 review tickets](Tickets/README.md). Each ticket states the ou
 | [Promotion rehearsal](Promotion/README.md) | Ensayo de promoción |
 | [OS quickstarts and FAQs](Onboarding/README.md) | Inicio rápido y FAQ por sistema |
 | [Bilingual rollout](Translations/README.md) | Implementación bilingüe |
-| [Lesson search integration](Lesson%20Plans%20%28CODEX%29/README.md) | Integración de búsqueda de lecciones |
+| [Lesson search integration](Lesson%20Plans/README.md) | Integración de búsqueda de lecciones |
 | [User stories](User%20Stories/README.md) | Historias de usuario |
 
 ## Español
