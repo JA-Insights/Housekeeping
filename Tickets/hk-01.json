@@ -1,0 +1,27 @@
+{
+  "id": "hk-01",
+  "status": "proposed",
+  "priority": "high",
+  "area": "structure",
+  "owner_role": "portfolio owner",
+  "depends_on": [],
+  "guide": "../Structure/README.md",
+  "title": {
+    "en": "Choose the workspace boundary",
+    "es": "Elige el límite del espacio"
+  },
+  "outcome": {
+    "en": "Record a non-Git umbrella, a private operations repo and six promoted product paths.",
+    "es": "Registra una raíz sin Git, un repo operativo privado y seis productos."
+  },
+  "acceptance": [
+    {
+      "en": "Check that a stub product works outside the umbrella and root discovery returns no enclosing repo.",
+      "es": "Comprueba un producto fuera del espacio y que la raíz no tenga un repo superior."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Check that a stub product works outside the umbrella and root discovery returns no enclosing repo.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Comprueba un producto fuera del espacio y que la raíz no tenga un repo superior."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "hk-07",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "structure",
+  "owner_role": "tool maintainer",
+  "depends_on": [
+    "hk-01"
+  ],
+  "guide": "../Structure/README.md",
+  "title": {
+    "en": "Package shared maintenance tools",
+    "es": "Empaqueta herramientas compartidas"
+  },
+  "outcome": {
+    "en": "Assign ownership for root scripts and tests, retaining path checks and versioned tool contracts.",
+    "es": "Asigna responsables a scripts y pruebas, con controles de rutas y contratos versionados."
+  },
+  "acceptance": [
+    {
+      "en": "Run each original test suite in the owning checkout with no root repository dependency.",
+      "es": "Ejecuta las pruebas en el clon responsable sin depender del repo raíz."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Run each original test suite in the owning checkout with no root repository dependency.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Ejecuta las pruebas en el clon responsable sin depender del repo raíz."
+  }
+}

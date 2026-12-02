@@ -1,0 +1,29 @@
+{
+  "id": "hk-09",
+  "status": "proposed",
+  "priority": "high",
+  "area": "promotion",
+  "owner_role": "portfolio maintainer",
+  "depends_on": [
+    "hk-01"
+  ],
+  "guide": "../Promotion/README.md",
+  "title": {
+    "en": "Make project promotion repeatable",
+    "es": "Haz repetible la promoción de proyectos"
+  },
+  "outcome": {
+    "en": "Approve the stage contract, executable rehearsal, evidence format and transition owner.",
+    "es": "Aprueba etapas, ensayo ejecutable, evidencia y responsable de transición."
+  },
+  "acceptance": [
+    {
+      "en": "Run a valid, conflicting and incomplete plan on a disposable workspace and review a sampled rollback.",
+      "es": "Ejecuta planes válido, en conflicto e incompleto y revisa una reversión de muestra."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Run a valid, conflicting and incomplete plan on a disposable workspace and review a sampled rollback.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Ejecuta planes válido, en conflicto e incompleto y revisa una reversión de muestra."
+  }
+}

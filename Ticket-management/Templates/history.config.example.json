@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "authority": {
+    "mode": "local",
+    "root": ".ticket-history",
+    "events_directory": "events"
+  },
+  "initialize": "on_first_use",
+  "exports": {
+    "format": "jsonl",
+    "public": "reviewed_summaries"
+  },
+  "notes": {
+    "en": "Example manifest. Keep user data and credentials in the configured store.",
+    "es": "Manifiesto de ejemplo. Conserva datos y credenciales en el almacén configurado."
+  }
+}

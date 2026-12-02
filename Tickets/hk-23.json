@@ -1,0 +1,29 @@
+{
+  "id": "hk-23",
+  "status": "proposed",
+  "priority": "high",
+  "area": "documentation",
+  "owner_role": "documentation owner",
+  "depends_on": [
+    "hk-01"
+  ],
+  "guide": "../Documentation/README.md",
+  "title": {
+    "en": "Assign one owner to each doc fact",
+    "es": "Asigna un responsable a cada dato documental"
+  },
+  "outcome": {
+    "en": "Map source globs to stable sections, link current facts and index dated records.",
+    "es": "Mapea archivos fuente a secciones, enlaza hechos e indexa registros históricos."
+  },
+  "acceptance": [
+    {
+      "en": "Prove one changed command, one broken anchor and one superseded rule are detected and routed.",
+      "es": "Comprueba detección de un comando cambiado, un ancla rota y una regla sustituida."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Prove one changed command, one broken anchor and one superseded rule are detected and routed.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Comprueba detección de un comando cambiado, un ancla rota y una regla sustituida."
+  }
+}

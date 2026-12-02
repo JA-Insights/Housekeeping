@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "notes": {
+    "en": "Example record. Replace placeholders in an authorized store.",
+    "es": "Registro de ejemplo. Sustituye los marcadores en un almacén autorizado."
+  },
+  "document_id": "sample-guide",
+  "source": {
+    "path": "docs/guide.md",
+    "locale": "en",
+    "revision": "replace-with-reviewed-revision"
+  },
+  "translation": {
+    "path": "docs/es/guide.md",
+    "locale": "es",
+    "status": "queued"
+  },
+  "owner_role": "Documentation owner / Responsable de documentación",
+  "reviewers": {
+    "language": "unassigned",
+    "technical": "unassigned"
+  },
+  "audience": "internal",
+  "parity_evidence": [],
+  "exception": null
+}

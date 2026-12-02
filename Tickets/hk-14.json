@@ -1,0 +1,29 @@
+{
+  "id": "hk-14",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "structure",
+  "owner_role": "spreadsheet tool maintainer",
+  "depends_on": [
+    "hk-02"
+  ],
+  "guide": "../Documentation/README.md",
+  "title": {
+    "en": "Verify the spreadsheet product handoff",
+    "es": "Verifica el traspaso del producto de hojas"
+  },
+  "outcome": {
+    "en": "Retain its active branch and provide a clean local demo with synthetic inputs.",
+    "es": "Conserva su rama activa y prepara una demo local limpia con entradas sintéticas."
+  },
+  "acceptance": [
+    {
+      "en": "Compare build and sample results from a standalone checkout and record tested OS versions.",
+      "es": "Compara compilación y resultados en un clon independiente y registra sistemas probados."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Compare build and sample results from a standalone checkout and record tested OS versions.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Compara compilación y resultados en un clon independiente y registra sistemas probados."
+  }
+}

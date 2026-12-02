@@ -1,0 +1,30 @@
+{
+  "id": "hk-30",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "structure",
+  "owner_role": "portfolio maintainer",
+  "depends_on": [
+    "hk-02",
+    "hk-09"
+  ],
+  "guide": "../Promotion/README.md",
+  "title": {
+    "en": "Consolidate incubation without losing refs",
+    "es": "Unifica candidatos sin perder referencias"
+  },
+  "outcome": {
+    "en": "Register research, web, game and prototype checkouts under projects with owners and lifecycle state.",
+    "es": "Registra proyectos de investigación, web, juegos y prototipos con responsable y etapa."
+  },
+  "acceptance": [
+    {
+      "en": "Verify branch sets and aliases, record licenses and confirm each workspace path is owned.",
+      "es": "Verifica ramas y alias, registra licencias y confirma cada responsable."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Verify branch sets and aliases, record licenses and confirm each workspace path is owned.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Verifica ramas y alias, registra licencias y confirma cada responsable."
+  }
+}

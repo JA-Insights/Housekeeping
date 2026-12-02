@@ -1,0 +1,30 @@
+{
+  "id": "hk-21",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "evaluation",
+  "owner_role": "evaluation steward",
+  "depends_on": [
+    "hk-18",
+    "hk-20"
+  ],
+  "guide": "../Skills/README.md",
+  "title": {
+    "en": "Compare baseline and skill-assisted work",
+    "es": "Compara trabajo base y con habilidad"
+  },
+  "outcome": {
+    "en": "Run blind randomized comparisons with fixed input, required controls and predeclared metrics.",
+    "es": "Ejecuta comparaciones ciegas aleatorias con entradas fijas, controles y métricas acordadas."
+  },
+  "acceptance": [
+    {
+      "en": "Reproduce a paired run and compare tests, violations, preference, latency and cost.",
+      "es": "Reproduce un par y compara pruebas, faltas, preferencia, latencia y coste."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Reproduce a paired run and compare tests, violations, preference, latency and cost.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Reproduce un par y compara pruebas, faltas, preferencia, latencia y coste."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "hk-11",
+  "status": "proposed",
+  "priority": "high",
+  "area": "structure",
+  "owner_role": "client-services owner",
+  "depends_on": [
+    "hk-01",
+    "hk-05"
+  ],
+  "guide": "../Structure/Data-boundaries.md",
+  "title": {
+    "en": "Establish the services product checkout",
+    "es": "Establece el clon del producto de servicios"
+  },
+  "outcome": {
+    "en": "Separate approved service source and deployment ownership from client files and media.",
+    "es": "Separa código y despliegue aprobados de archivos de clientes y medios."
+  },
+  "acceptance": [
+    {
+      "en": "Run the public demo in a clean checkout and resolve private artifacts in an authorized store separately.",
+      "es": "Ejecuta la demo en un clon limpio y resuelve artefactos privados en un almacén autorizado."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Run the public demo in a clean checkout and resolve private artifacts in an authorized store separately.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Ejecuta la demo en un clon limpio y resuelve artefactos privados en un almacén autorizado."
+  }
+}

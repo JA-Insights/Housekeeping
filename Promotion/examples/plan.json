@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project_id": "sample-candidate",
+  "owner_role": "Tool maintainer / Responsable de la herramienta",
+  "source": "projects/sample-candidate",
+  "destination": "tools/sample-tool",
+  "evidence": {
+    "decision": "demo/decision",
+    "backup": "demo/backup",
+    "history": "demo/history",
+    "dependencies": "demo/dependencies",
+    "audience": "demo/audience",
+    "onboarding": "demo/onboarding",
+    "rollback": "demo/rollback"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "hk-27",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "translation",
+  "owner_role": "code owner",
+  "depends_on": [
+    "hk-26"
+  ],
+  "guide": "../Translations/Code-comments.md",
+  "title": {
+    "en": "Backfill comments without code changes",
+    "es": "Completa comentarios sin cambiar código"
+  },
+  "outcome": {
+    "en": "Queue repositories by risk and use token-aware comparison for explanatory comment changes.",
+    "es": "Ordena repos por riesgo y compara elementos ejecutables al cambiar comentarios."
+  },
+  "acceptance": [
+    {
+      "en": "Verify token parity, build and tests for each batch and inspect runtime-visible docstrings separately.",
+      "es": "Verifica equivalencia, compilación y pruebas y revisa cadenas visibles por separado."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Verify token parity, build and tests for each batch and inspect runtime-visible docstrings separately.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Verifica equivalencia, compilación y pruebas y revisa cadenas visibles por separado."
+  }
+}

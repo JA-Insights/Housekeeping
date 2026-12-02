@@ -1,0 +1,29 @@
+{
+  "id": "hk-05",
+  "status": "proposed",
+  "priority": "high",
+  "area": "data",
+  "owner_role": "workspace owner",
+  "depends_on": [
+    "hk-01"
+  ],
+  "guide": "../Structure/Data-boundaries.md",
+  "title": {
+    "en": "Choose the secure-storage parent",
+    "es": "Elige el padre del almacenamiento seguro"
+  },
+  "outcome": {
+    "en": "Approve a sibling placement only once access, sync and enclosing repo conditions are verified.",
+    "es": "Aprueba una ubicación hermana después de comprobar acceso, sincronización y límites Git."
+  },
+  "acceptance": [
+    {
+      "en": "Verify resolved paths, permissions, allowed backup location and absence from Git staging.",
+      "es": "Verifica rutas resueltas, permisos, copia autorizada y ausencia del índice Git."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Verify resolved paths, permissions, allowed backup location and absence from Git staging.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Verifica rutas resueltas, permisos, copia autorizada y ausencia del índice Git."
+  }
+}

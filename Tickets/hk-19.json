@@ -1,0 +1,29 @@
+{
+  "id": "hk-19",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "skills",
+  "owner_role": "learning steward",
+  "depends_on": [
+    "hk-17"
+  ],
+  "guide": "../Skills/README.md",
+  "title": {
+    "en": "Route proven lessons back to the catalog",
+    "es": "Devuelve lecciones probadas al catálogo"
+  },
+  "outcome": {
+    "en": "Require complete evidence and a check, then distinguish availability from enforcement.",
+    "es": "Exige evidencia y control, y distingue disponibilidad de obligatoriedad."
+  },
+  "acceptance": [
+    {
+      "en": "Submit a synthetic lesson, follow it through owner review, and inspect generated project applicability.",
+      "es": "Envía una lección sintética y revisa su aprobación y aplicabilidad generada."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Submit a synthetic lesson, follow it through owner review, and inspect generated project applicability.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Envía una lección sintética y revisa su aprobación y aplicabilidad generada."
+  }
+}

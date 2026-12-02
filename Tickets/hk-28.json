@@ -1,0 +1,30 @@
+{
+  "id": "hk-28",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "translation",
+  "owner_role": "documentation owner",
+  "depends_on": [
+    "hk-23",
+    "hk-26"
+  ],
+  "guide": "../Translations/README.md",
+  "title": {
+    "en": "Backfill and maintain both doc locales",
+    "es": "Completa y mantiene los idiomas documentales"
+  },
+  "outcome": {
+    "en": "Track paired files, source revisions, glossary, review status and bounded exceptions.",
+    "es": "Registra archivos emparejados, revisiones, glosario, estado y excepciones acotadas."
+  },
+  "acceptance": [
+    {
+      "en": "Change a source in a fixture, detect stale translation and follow the linked review to closure.",
+      "es": "Cambia una fuente de prueba, detecta traducción atrasada y sigue la revisión hasta el cierre."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Change a source in a fixture, detect stale translation and follow the linked review to closure.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Cambia una fuente de prueba, detecta traducción atrasada y sigue la revisión hasta el cierre."
+  }
+}

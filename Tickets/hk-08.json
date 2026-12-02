@@ -1,0 +1,29 @@
+{
+  "id": "hk-08",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "structure",
+  "owner_role": "archive steward",
+  "depends_on": [
+    "hk-01"
+  ],
+  "guide": "../Structure/README.md",
+  "title": {
+    "en": "Disambiguate archives and local clutter",
+    "es": "Aclara archivos históricos y residuos"
+  },
+  "outcome": {
+    "en": "Classify archives, media, personal files, empty folders, external installs and caches by owner and retention.",
+    "es": "Clasifica archivos, medios, documentos personales, carpetas vacías, instalaciones y cachés."
+  },
+  "acceptance": [
+    {
+      "en": "Review duplicate hashes, active processes and permissions before approving any retirement.",
+      "es": "Revisa sumas de duplicados, procesos activos y permisos antes de retirar archivos."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Review duplicate hashes, active processes and permissions before approving any retirement.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Revisa sumas de duplicados, procesos activos y permisos antes de retirar archivos."
+  }
+}

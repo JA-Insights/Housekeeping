@@ -1,0 +1,7 @@
+# EN: Keep the workspace-specific audit evidence outside the public history.
+# ES: Mantén las pruebas específicas del espacio fuera del historial público.
+/local-evidence/
+
+# EN: Ignore caches produced by the rehearsal and tests.
+# ES: Excluye cachés del ensayo y las pruebas.
+__pycache__/

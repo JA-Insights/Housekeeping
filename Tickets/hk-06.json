@@ -1,0 +1,29 @@
+{
+  "id": "hk-06",
+  "status": "proposed",
+  "priority": "high",
+  "area": "data",
+  "owner_role": "data steward",
+  "depends_on": [
+    "hk-05"
+  ],
+  "guide": "../Structure/Data-boundaries.md",
+  "title": {
+    "en": "Rehearse the product data vault move",
+    "es": "Ensaya el traslado del almacén de datos"
+  },
+  "outcome": {
+    "en": "Plan each external vault with stable locator, lineage, environment and restore evidence.",
+    "es": "Planifica cada almacén con localizador, linaje, entorno y prueba de restauración."
+  },
+  "acceptance": [
+    {
+      "en": "Restore a sample, compare checksums and run one fixture-only and one authorized data read.",
+      "es": "Restaura una muestra, compara sumas y prueba una lectura sintética y otra autorizada."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Restore a sample, compare checksums and run one fixture-only and one authorized data read.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Restaura una muestra, compara sumas y prueba una lectura sintética y otra autorizada."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Housekeeping proposal / Propuesta de orden",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "status",
+    "priority",
+    "area",
+    "owner_role",
+    "depends_on",
+    "guide",
+    "title",
+    "outcome",
+    "acceptance",
+    "how_to_validate"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^hk-[0-9]{2}$"
+    },
+    "status": {
+      "const": "proposed"
+    },
+    "priority": {
+      "enum": [
+        "high",
+        "normal",
+        "low"
+      ]
+    },
+    "area": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner_role": {
+      "type": "string",
+      "minLength": 1
+    },
+    "depends_on": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^hk-[0-9]{2}$"
+      }
+    },
+    "guide": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "$ref": "#/$defs/localized"
+    },
+    "outcome": {
+      "$ref": "#/$defs/localized"
+    },
+    "acceptance": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/localized"
+      }
+    },
+    "how_to_validate": {
+      "$ref": "#/$defs/localized"
+    }
+  },
+  "$defs": {
+    "localized": {
+      "type": "object",
+      "required": [
+        "en",
+        "es"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "es": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

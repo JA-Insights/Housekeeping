@@ -1,0 +1,27 @@
+{
+  "id": "hk-25",
+  "status": "proposed",
+  "priority": "high",
+  "area": "translation",
+  "owner_role": "workspace owner",
+  "depends_on": [],
+  "guide": "../Translations/README.md",
+  "title": {
+    "en": "Record the enterprise bilingual scope",
+    "es": "Registra el alcance bilingüe general"
+  },
+  "outcome": {
+    "en": "Approve locale pair, rollout, immutable originals, comments-only code scope and access rules.",
+    "es": "Aprueba idiomas, etapas, originales inmutables, alcance de comentarios y acceso."
+  },
+  "acceptance": [
+    {
+      "en": "Trace one policy and three artifact classes to the approved current scope and superseded source rules.",
+      "es": "Vincula una política y tres tipos de artefactos al alcance vigente y sus reglas sustituidas."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Trace one policy and three artifact classes to the approved current scope and superseded source rules.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Vincula una política y tres tipos de artefactos al alcance vigente y sus reglas sustituidas."
+  }
+}

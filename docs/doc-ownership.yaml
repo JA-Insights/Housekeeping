@@ -1,0 +1,14 @@
+# EN: Map artifacts to the guide that owns the procedure.
+# ES: Mapea artefactos a la guía responsable del procedimiento.
+owners:
+  "Promotion/**": "Promotion/README.md#run-the-rehearsal"
+  "Tickets/**": "Tickets/README.md"
+  "Onboarding/**": "Onboarding/README.md"
+  "Translations/**": "Translations/README.md"
+  "Skills/**": "Skills/README.md"
+  "Structure/**": "Structure/README.md"
+  "Documentation/**": "Documentation/README.md"
+  "Ticket-management/**": "Ticket-management/README.md"
+  "web/**": "web/README.md"
+  "Lesson Plans/**": "Lesson Plans/README.md#module-contract"
+  "User Stories/**": "User Stories/README.md"

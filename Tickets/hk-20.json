@@ -1,0 +1,30 @@
+{
+  "id": "hk-20",
+  "status": "proposed",
+  "priority": "high",
+  "area": "editions",
+  "owner_role": "distribution owner",
+  "depends_on": [
+    "hk-17",
+    "hk-18"
+  ],
+  "guide": "../Skills/README.md",
+  "title": {
+    "en": "Gate premium policy outside public Git",
+    "es": "Protege políticas de pago fuera de Git público"
+  },
+  "outcome": {
+    "en": "Ship a complete free baseline and authorize protected artifact delivery on the server.",
+    "es": "Publica una base gratuita completa y autoriza en servidor la entrega de contenido protegido."
+  },
+  "acceptance": [
+    {
+      "en": "Test an anonymous, entitled and revoked client, including offline receipts and absent premium bytes.",
+      "es": "Prueba clientes anónimo, autorizado y revocado, recibos sin conexión y ausencia de contenido protegido."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Test an anonymous, entitled and revoked client, including offline receipts and absent premium bytes.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Prueba clientes anónimo, autorizado y revocado, recibos sin conexión y ausencia de contenido protegido."
+  }
+}

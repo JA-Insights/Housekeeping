@@ -1,0 +1,29 @@
+{
+  "id": "hk-31",
+  "status": "proposed",
+  "priority": "normal",
+  "area": "documentation",
+  "owner_role": "documentation owner",
+  "depends_on": [
+    "hk-23"
+  ],
+  "guide": "../Documentation/README.md",
+  "title": {
+    "en": "Resolve broken links and stale handoffs",
+    "es": "Resuelve enlaces rotos y traspasos obsoletos"
+  },
+  "outcome": {
+    "en": "Fix authoritative links, keep historical evidence, and give handoffs owners and expiry.",
+    "es": "Corrige enlaces vigentes, conserva evidencia y asigna responsables y vencimientos."
+  },
+  "acceptance": [
+    {
+      "en": "Verify a live link, two retired paths and one expired handoff against the new ownership index.",
+      "es": "Verifica un enlace vigente, dos rutas retiradas y un traspaso vencido con el índice."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Verify a live link, two retired paths and one expired handoff against the new ownership index.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Verifica un enlace vigente, dos rutas retiradas y un traspaso vencido con el índice."
+  }
+}

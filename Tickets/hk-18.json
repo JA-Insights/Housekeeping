@@ -1,0 +1,29 @@
+{
+  "id": "hk-18",
+  "status": "proposed",
+  "priority": "high",
+  "area": "skills",
+  "owner_role": "integration maintainer",
+  "depends_on": [
+    "hk-17"
+  ],
+  "guide": "../Skills/README.md",
+  "title": {
+    "en": "Load policy from a standalone checkout",
+    "es": "Carga políticas desde un clon independiente"
+  },
+  "outcome": {
+    "en": "Publish small repo instructions and adapters that resolve one pinned contract in either direction.",
+    "es": "Publica instrucciones y adaptadores que resuelvan un contrato fijado en ambas direcciones."
+  },
+  "acceptance": [
+    {
+      "en": "Run entry-point and explicit-cue tests from root and from separate OS checkouts with no parent policy.",
+      "es": "Prueba puntos de entrada e invocaciones desde la raíz y clones sin política superior."
+    }
+  ],
+  "how_to_validate": {
+    "en": "Record the source revision, test conditions, and a passing result for each acceptance step. Run entry-point and explicit-cue tests from root and from separate OS checkouts with no parent policy.",
+    "es": "Registra la revisión, las condiciones y un resultado válido para cada paso. Prueba puntos de entrada e invocaciones desde la raíz y clones sin política superior."
+  }
+}
