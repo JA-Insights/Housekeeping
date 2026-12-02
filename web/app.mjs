@@ -1,7 +1,7 @@
 // EN: Run the local web workbench. ES: Ejecuta la mesa de trabajo local.
 // Docs: web/README.md. Catalog: docs/doc-ownership.yaml.
-import { analyzeTickets, normalizeTipUrl } from "./audit.mjs";
-import { tipUrl } from "./settings.mjs";
+import { analyzeTickets, chooseTheme, normalizeBackUrl, normalizeTipUrl } from "./audit.mjs";
+import { backUrl, themeKey, tipUrl } from "./settings.mjs";
 
 const copy = {
   en: {
@@ -10,7 +10,7 @@ const copy = {
     intro: "Find overlapping work, broken links and dependency loops before you file another ticket.",
     input: "Ticket export", format: "Paste a JSON array with an ID and title per ticket, or open a local JSON file.",
     json: "Ticket JSON", check: "Review tickets", sample: "Try an example", open: "Open JSON",
-    results: "Findings", download: "Export findings", tip: "Leave a tip",
+    results: "Findings", download: "Export findings", tip: "Leave a tip", back: "Back to the site",
     empty: "Run a review to see suggested actions here.",
     privacy: "The review runs in your browser. Housekeeping does not upload your ticket data.",
     clean: "No findings in the supplied tickets.", count: "Findings. Review each suggestion before acting.",
@@ -33,7 +33,7 @@ const copy = {
     intro: "Detecta trabajo repetido, enlaces rotos y ciclos de dependencias antes de crear otro ticket.",
     input: "Exportación de tickets", format: "Pega un arreglo JSON con ID y título por ticket, o abre un archivo JSON local.",
     json: "JSON de tickets", check: "Revisar tickets", sample: "Probar un ejemplo", open: "Abrir JSON",
-    results: "Hallazgos", download: "Exportar hallazgos", tip: "Dejar una propina",
+    results: "Hallazgos", download: "Exportar hallazgos", tip: "Dejar una propina", back: "Volver al sitio",
     empty: "Ejecuta una revisión para ver sugerencias aquí.",
     privacy: "La revisión se ejecuta en tu navegador. Housekeeping no carga tus tickets en un servidor.",
     clean: "No se detectaron hallazgos en los tickets proporcionados.", count: "Hallazgos. Revisa las sugerencias antes de actuar.",
@@ -64,10 +64,21 @@ const trigger = document.querySelector("#language");
 const file = document.querySelector("#file");
 const download = document.querySelector("#download");
 const tip = document.querySelector("#tip");
+const back = document.querySelector("#back");
 const safeLink = normalizeTipUrl(tipUrl);
 if (safeLink) {
   tip.href = safeLink;
   tip.hidden = false;
+}
+
+// EN: Follow the host site's saved light/dark choice and show the way back, only when settings.mjs names them.
+// ES: Sigue la elección claro/oscuro del sitio anfitrión y muestra el regreso, solo si settings.mjs los indica.
+const savedTheme = chooseTheme(themeKey, key => localStorage.getItem(key));
+if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+const backLink = normalizeBackUrl(backUrl);
+if (backLink) {
+  back.href = backLink;
+  back.hidden = false;
 }
 
 const limit = 2_000_000;

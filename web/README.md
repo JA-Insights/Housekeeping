@@ -10,6 +10,12 @@ Paste or open a UTF-8 JSON array with up to 500 records and 2 MB. Each needs str
 
 Pega o abre un arreglo JSON UTF-8 de hasta 500 entradas y 2 MB. Cada registro necesita `id` y `title` de texto. Añade `outcome` y listas opcionales de IDs en `depends_on`, `blocks` o `related`. Consulta las [pautas de tickets](../Ticket-management/README.md) para interpretar hallazgos. El navegador no actualiza el gestor ni conserva la entrada entre visitas. Los hallazgos son sugerencias. Una referencia ausente puede existir fuera de la exportación.
 
+## Embedding in a site / Dentro de un sitio
+
+A host site can edit `settings.mjs`: `backUrl` is a relative link back to the site (for example `../../lab.html`; the tool refuses any other origin) and `themeKey` is the `localStorage` key under which the site saves `light` or `dark`, so the page follows the site's switch. Both are empty by default and the tool then stands alone and follows the device.
+
+Un sitio anfitrión puede editar `settings.mjs`: `backUrl` es un enlace relativo de regreso (por ejemplo `../../lab.html`; la herramienta rechaza otro origen) y `themeKey` es la clave de `localStorage` con la que el sitio guarda `light` o `dark`, para seguir su interruptor. Ambos van vacíos por defecto y la herramienta funciona sola siguiendo al dispositivo.
+
 ## Release and optional tips / Publicación y propinas opcionales
 
 Deploy `index.html`, `audit.mjs`, `app.mjs`, `settings.mjs` and `styles.css` together at a versioned static path. Keep the default tip setting empty until the maintainer has verified their checkout link. A configured, credential-free HTTPS link enables the tip button. The review remains free whether the button is present or used. The tool uses no account, payment SDK, webhook or analytics. Roll back by restoring the previous five-file release and its link together.

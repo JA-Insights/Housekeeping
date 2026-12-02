@@ -11,10 +11,14 @@
   --accent-ink: #fff;
   font: 1rem/1.5 system-ui, sans-serif;
 }
+/* EN: Dark follows the device unless the host site saved a choice (data-theme). ES: Oscuro sigue al dispositivo salvo que el sitio guarde una elección. */
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #14211d; --panel: #1b3027; --rail: #24382f; --ink: #e9f5ef;
+  :root:not([data-theme="light"]) { --bg: #14211d; --panel: #1b3027; --rail: #24382f; --ink: #e9f5ef;
     --muted: #bdd3c9; --border: #576f65; --accent: #a8e6cb; --accent-ink: #13291f; }
 }
+:root[data-theme="dark"] { color-scheme: dark; --bg: #14211d; --panel: #1b3027; --rail: #24382f; --ink: #e9f5ef;
+  --muted: #bdd3c9; --border: #576f65; --accent: #a8e6cb; --accent-ink: #13291f; }
+:root[data-theme="light"] { color-scheme: light; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--bg); color: var(--ink); }

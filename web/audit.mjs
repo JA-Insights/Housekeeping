@@ -115,3 +115,38 @@ export function normalizeTipUrl(value) {
     return null;
   }
 }
+
+/**
+ * EN: Return a same-site relative link or null. Behavior: accepts only a string that starts with "." or a letter and has no scheme and no "//"
+ * or backslash and no control or whitespace character, so a host site can add a way back without the tool ever linking to another origin or running a script. Input: value (any).
+ * Output: the string, or null. Errors: none.
+ * ES: Devuelve un enlace relativo del mismo sitio o null. Comportamiento: solo acepta texto que empieza por "." o letra, sin esquema, "//" ni
+ * barra invertida; el sitio anfitrion puede ofrecer un regreso sin que la herramienta enlace a otro origen ni ejecute un script.
+ * Entrada: value (cualquiera). Salida: el texto o null. Errores: ninguno.
+ * Docs: web/README.md#embedding-in-a-site; Catalog: docs/doc-ownership.yaml
+ */
+export function normalizeBackUrl(value) {
+  // EN: Browsers drop tabs and newlines inside a URL, so any control or whitespace character is refused before the scheme test.
+  // ES: Los navegadores ignoran tabuladores y saltos dentro de una URL; se rechaza todo caracter de control o espacio antes de revisar el esquema.
+  if (typeof value !== "string" || /[\u0000- \u007f-\u009f]/.test(value) || !/^[.\w]/.test(value) || /^[a-z][a-z0-9+.-]*:/i.test(value)) return null;
+  return value.includes("//") || value.includes("\\") ? null : value;
+}
+
+/**
+ * EN: Read the host site's saved theme. Behavior: calls read(key) and returns "light" or "dark" only; any other value, an empty key or a
+ * storage that throws (blocked or private mode) gives null, so the page falls back to the device setting. Input: key (string), read (function
+ * from key to string or null). Output: "light", "dark" or null. Errors: none (they are caught).
+ * ES: Lee el tema guardado por el sitio anfitrion. Comportamiento: llama a read(key) y devuelve solo "light" o "dark"; cualquier otro valor,
+ * una clave vacia o un almacenamiento que falla da null y la pagina usa el ajuste del dispositivo. Entrada: key (texto), read (funcion de clave a
+ * texto o null). Salida: "light", "dark" o null. Errores: ninguno (se capturan).
+ * Docs: web/README.md#embedding-in-a-site; Catalog: docs/doc-ownership.yaml
+ */
+export function chooseTheme(key, read) {
+  if (!key) return null;
+  try {
+    const value = read(key);
+    return value === "light" || value === "dark" ? value : null;
+  } catch {
+    return null;
+  }
+}
