@@ -15,10 +15,12 @@ Start with the [32 review tickets](Tickets/README.md). Each ticket states the ou
 | [Promotion rehearsal](Promotion/README.md) | Ensayo de promoción |
 | [OS quickstarts and FAQs](Onboarding/README.md) | Inicio rápido y FAQ por sistema |
 | [Bilingual rollout](Translations/README.md) | Implementación bilingüe |
-| [Lesson search integration](Lesson%20Plans%20%28CODEX%29/README.md) | Integración de búsqueda de lecciones |
+| [Lesson search integration](Lesson%20Plans/README.md) | Integración de búsqueda de lecciones |
 | [User stories](User%20Stories/README.md) | Historias de usuario |
 
-## Español
+## Español (Léame)
+
+Versión completa en español: [docs/es/README.md](docs/es/README.md).
 
 Housekeeping revisa exportaciones de tickets en el navegador y ofrece propuestas para organizar proyectos independientes. Ejecuta la [herramienta gratuita](web/README.md) para encontrar trabajo repetido, referencias erróneas y ciclos. Las guías cubren carpetas, cambios reversibles, documentación, habilidades, desviaciones y traspaso bilingüe.
 

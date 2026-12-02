@@ -5,6 +5,7 @@ owners:
   "Tickets/**": "Tickets/README.md"
   "Onboarding/**": "Onboarding/README.md"
   "Translations/**": "Translations/README.md"
+  "docs/es/**": "Translations/README.md"
   "Skills/**": "Skills/README.md"
   "Structure/**": "Structure/README.md"
   "Documentation/**": "Documentation/README.md"

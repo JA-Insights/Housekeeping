@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "notes": {
+    "en": "Pilot records, filled from tracking-template.json. sha256 is an added field: it lets a script tell that a source changed after its translation. sha256 is the identity of the source: a test compares it with the file as it is now, so it survives a squash or rebase merge. revision is the commit the translation was made from, kept for reading only; it is never looked up.",
+    "es": "Registros del piloto, completados desde tracking-template.json. sha256 es un campo añadido: permite saber por script que la fuente cambió después de su traducción. sha256 es la identidad de la fuente: una prueba lo compara con el archivo actual, así que sobrevive a un squash o rebase. revision es el commit desde el que se tradujo, solo para lectura; nunca se consulta."
+  },
+  "records": [
+    {
+      "document_id": "root-readme",
+      "source": {
+        "path": "README.md",
+        "locale": "en",
+        "revision": "1f185e2",
+        "sha256": "8257f789c7b853d9fe562ff36b5d159a370bba6072952e11c76fd39c1540deb7"
+      },
+      "translation": {
+        "path": "docs/es/README.md",
+        "locale": "es",
+        "status": "drafted, awaiting language and technical review"
+      },
+      "owner_role": "Documentation owner / Responsable de documentación",
+      "reviewers": {
+        "language": "unassigned",
+        "technical": "unassigned"
+      },
+      "audience": "public",
+      "parity_evidence": [
+        "python Translations/tests/test_pilot_parity.py: same commands, links and table rows"
+      ],
+      "exception": null
+    },
+    {
+      "document_id": "web-readme",
+      "source": {
+        "path": "web/README.md",
+        "locale": "en",
+        "revision": "1f185e2",
+        "sha256": "41c074487e1b90fa6cde015b279f93af998ac6b0a150196506b395868f0f1e33"
+      },
+      "translation": {
+        "path": "docs/es/web-README.md",
+        "locale": "es",
+        "status": "drafted, awaiting language and technical review"
+      },
+      "owner_role": "Documentation owner / Responsable de documentación",
+      "reviewers": {
+        "language": "unassigned",
+        "technical": "unassigned"
+      },
+      "audience": "public",
+      "parity_evidence": [
+        "python Translations/tests/test_pilot_parity.py: same commands, links and table rows"
+      ],
+      "exception": null
+    }
+  ]
+}

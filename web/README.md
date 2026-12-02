@@ -2,6 +2,8 @@
 
 [View the desktop example / Ver el ejemplo de escritorio](desktop-preview.png)
 
+Léame completo en español: [docs/es/web-README.md](../docs/es/web-README.md).
+
 From this checkout run `python -m http.server 8100 --bind 127.0.0.1 --directory web`. On Windows, use `py -3` if needed. Open `http://127.0.0.1:8100/` and select **Try an example**. Expect a duplicate, an absent reference and a dependency loop. Switch to Spanish and export the results. Stop the server with Ctrl+C when done.
 
 ## Input / Entrada
