@@ -11,7 +11,9 @@ const STOP_WORDS = new Set((
   'al aqui como con cual de del donde el en es esta estan la las lo los me mi o para por puedo que se su un una y'
 ).split(' '));
 
-const CONCEPTS = {
+// EN: Default aliases, written for the Housekeeping lessons; a host passes its own through the concepts option.
+// ES: Alias predeterminados de las lecciones de Housekeeping; cada aplicación aporta los suyos con la opción concepts.
+const DEFAULT_CONCEPTS = {
   'data-location': ['actual dataset', 'actual datasets', 'real data', 'external data', 'outside data', 'datos reales', 'datos externos', 'ubicacion de datos'],
   'source-authority': ['which doc wins', 'source of truth', 'owning document', 'doc owner', 'fuente de referencia', 'documento responsable', 'que documento manda'],
   'history-event': ['ticket history', 'issue history', 'work log', 'who changed', 'audit trail', 'historial de tickets', 'historial de cambios', 'quien cambio'],
@@ -21,23 +23,39 @@ const CONCEPTS = {
 };
 
 /**
- * EN: Turn one text string into a set of lexical and manually mapped concept tokens.
- * ES: Convierte un texto en un conjunto de términos y conceptos definidos de forma explícita.
+ * EN: Turn one text string into a set of lexical tokens plus the concepts whose alias phrases it contains.
+ * ES: Convierte un texto en términos y en los conceptos cuyas frases alias contiene.
  * Docs: README.md#module-contract; Catalog: ../docs/doc-ownership.yaml
  */
-function tokenize(text) {
+function tokenize(text, concepts) {
   const words = text.normalize('NFD').replace(/\p{Mark}/gu, '').toLowerCase().match(/[\p{Letter}\p{Number}]+/gu) ?? [];
   const tokens = new Set(words.filter((word) => word.length > 1 && !STOP_WORDS.has(word)));
   const phrase = ` ${words.join(' ')} `;
 
   // EN: Match complete phrases so an alias cannot trigger inside an unrelated word.
   // ES: Busca frases completas para evitar coincidencias dentro de otras palabras.
-  for (const [concept, aliases] of Object.entries(CONCEPTS)) {
+  for (const [concept, aliases] of Object.entries(concepts)) {
     if (aliases.some((alias) => phrase.includes(` ${alias} `))) {
       tokens.add(`@${concept}`);
     }
   }
   return tokens;
+}
+
+/**
+ * EN: Check a concept table (slug key to an array of nonempty alias phrases). Raise TypeError when invalid.
+ * ES: Comprueba una tabla de conceptos (clave slug y lista de frases alias no vacías). Genera TypeError si es inválida.
+ * Docs: README.md#module-contract; Catalog: ../docs/doc-ownership.yaml
+ */
+function requireConcepts(concepts) {
+  if (concepts === null || typeof concepts !== 'object' || Array.isArray(concepts)) {
+    throw new TypeError('concepts must be an object of alias arrays.');
+  }
+  for (const [key, aliases] of Object.entries(concepts)) {
+    if (!SLUG.test(key) || !Array.isArray(aliases) || aliases.some((alias) => typeof alias !== 'string' || !alias.trim())) {
+      throw new TypeError('Each concept needs a slug key and an array of nonempty alias phrases.');
+    }
+  }
 }
 
 /**
@@ -85,7 +103,7 @@ function copyCitation(citation) {
  * ES: Valida e indexa una lección publicada y autorizada. Devuelve una copia y sus términos o genera TypeError.
  * Docs: README.md#module-contract; Catalog: ../docs/doc-ownership.yaml
  */
-function indexLesson(lesson) {
+function indexLesson(lesson, concepts) {
   const { id, locale, topic, audience, title, summary, keywords = [] } = lesson;
   if (typeof id !== 'string' || !SLUG.test(id) || typeof topic !== 'string' || !SLUG.test(topic) || !LOCALES.has(locale)) {
     throw new TypeError('Lesson id and topic must be slugs and locale must be en or es.');
@@ -99,7 +117,7 @@ function indexLesson(lesson) {
   // EN: Let the strongest field win so repeated words cannot inflate relevance.
   // ES: Usa el campo más fuerte para que las palabras repetidas no inflen la relevancia.
   for (const [field, weight] of [[summary, 1], [keywords.join(' '), 2], [title, 3]]) {
-    for (const token of tokenize(field)) {
+    for (const token of tokenize(field, concepts)) {
       weights.set(token, weight);
     }
   }
@@ -146,16 +164,19 @@ function copyResult({ record }) {
 /**
  * EN: Build a read-only searcher from a lesson array and a trusted audience array.
  * EN: search accepts a string plus locale, topic and limit, returning matches or a clarification reason.
+ * EN: Option concepts replaces the built-in alias phrases ({} disables them).
  * EN: Invalid arguments or duplicate authorized IDs within a locale raise TypeError.
  * ES: Crea un buscador de solo lectura con lecciones y audiencias aportadas por un consumidor confiable.
  * ES: search recibe texto, idioma, tema y límite, y devuelve resultados o un motivo para pedir aclaración.
+ * ES: La opción concepts reemplaza los alias integrados ({} los desactiva).
  * ES: Los argumentos inválidos o los ID autorizados duplicados por idioma generan TypeError.
  * Docs: README.md#module-contract; Catalog: ../docs/doc-ownership.yaml
  */
-export function createLessonSearcher(lessons, { allowedAudiences = ['public'] } = {}) {
+export function createLessonSearcher(lessons, { allowedAudiences = ['public'], concepts = DEFAULT_CONCEPTS } = {}) {
   if (!Array.isArray(lessons) || !Array.isArray(allowedAudiences) || allowedAudiences.some((audience) => !AUDIENCES.has(audience))) {
     throw new TypeError('Provide a lesson array and recognized allowed audiences.');
   }
+  requireConcepts(concepts);
   const allowed = new Set(allowedAudiences);
   const entries = [];
   const indexedIds = new Set();
@@ -166,7 +187,7 @@ export function createLessonSearcher(lessons, { allowedAudiences = ['public'] } 
     if (!allowed.has(lesson?.audience) || lesson.state !== 'published') {
       continue;
     }
-    const entry = indexLesson(lesson);
+    const entry = indexLesson(lesson, concepts);
     const identity = `${entry.record.locale}:${entry.record.id}`;
     if (indexedIds.has(identity)) {
       throw new TypeError('Lesson IDs must be unique within each locale.');
@@ -198,7 +219,7 @@ export function createLessonSearcher(lessons, { allowedAudiences = ['public'] } 
       return { status: 'clarify', reason: 'no-match', results: [] };
     }
 
-    const terms = tokenize(normalizedQuery);
+    const terms = tokenize(normalizedQuery, concepts);
     if (terms.size === 0) {
       return { status: 'clarify', reason: 'empty-query', results: [] };
     }

@@ -21,6 +21,10 @@ Each record has `id`, `locale` (`en` or `es`), `topic`, `audience` (`public`, `i
 
 `createLessonSearcher` indexes published records in the authorized audience partition. Public is the default. An authenticated host can supply an explicit `allowedAudiences` list on construction. The host must establish access before giving the module any records. For a browser bundle, build and serve only the authorized partition. Records supplied to a browser can be inspected regardless of search behavior. Use public-safe fixtures for demonstrations.
 
+**Published index format.** The index is a JSON array of the records above; [fixtures/lessons.json](fixtures/lessons.json) is the reference file. A host builds the array from its own catalog and passes it to the constructor.
+
+**Concept aliases.** The built-in phrase aliases (data location, rollback and similar) were written for the Housekeeping lessons. A host passes its own with `createLessonSearcher(lessons, { concepts: { 'data-folder': ['where the files live'] } })`, or `{ concepts: {} }` for none. Keys are slugs and values are arrays of nonempty phrases; anything else throws `TypeError`.
+
 Queries default to English and return up to five results. The caller can set locale, topic and a limit from one to twenty. Policy/index construction controls audience access. Locale and topic filter exact-ID and natural language results alike. An exact ID has priority. Ranking uses accent-normalized query terms, explicit bilingual phrase aliases and field weights. Repeat terms carry no extra weight. Unknown content, empty queries and equal best scores request clarification.
 
 On success the return value is `{status: 'match', results: [...]}`; each result holds the title, summary, topic, audience, locale, ID and citation. An unsuccessful query takes the form `{status: 'clarify', reason: 'empty-query' | 'no-match' | 'ambiguous', results: []}`. Display the host's localized help text and a lesson-browser link. The module throws `TypeError` for an invalid option or invalid visible published record. Treat those errors as integration problems and log them via the host.
@@ -49,6 +53,8 @@ Módulo ES para navegador y Node que consulta lecciones mediante preguntas, ID e
 ### Contrato del módulo
 
 Copia `lesson-search.mjs` y usa el ejemplo de importación anterior. Cada registro incluye `id`, `locale` (`en` o `es`), `topic`, `audience` (`public`, `internal` o `restricted`), `state`, `title`, `summary`, `keywords` opcional (lista de textos) y `citation` con etiqueta, URL y revisión (`label`, `href`, `revision`). Los ID y temas usan letras ASCII minúsculas, números, puntos y guiones. Las traducciones comparten ID, único por idioma. Cada URL es HTTPS o relativa a la raíz, sin credenciales y sin ruta relativa al protocolo. La revisión indica la versión que respalda el resumen.
+
+**Formato del índice.** Una lista JSON de los registros anteriores; [fixtures/lessons.json](fixtures/lessons.json) es el archivo de referencia. **Alias de conceptos.** Los alias integrados son de las lecciones de Housekeeping; cada aplicación aporta los suyos con la opción `concepts`, o `{ concepts: {} }` para ninguno.
 
 `createLessonSearcher` indexa solo lecciones publicadas de la partición autorizada. La predeterminada es pública. Un consumidor autenticado puede establecer `allowedAudiences` en la construcción. Comprueba el acceso antes de entregar registros al módulo. En el navegador, distribuye solo la partición autorizada. Los registros entregados al navegador se pueden inspeccionar. Usa muestras aptas para publicación.
 

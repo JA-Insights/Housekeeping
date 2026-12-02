@@ -114,3 +114,29 @@ test('inputs are copied and ranked output is detached', () => {
   first.results[0].citation.href = '/changed-output';
   assert.equal(searcher.search('external-data').results[0].citation.href, publicEnglish.citation.href);
 });
+
+// EN: A host must be able to replace the built-in phrase aliases so the module carries no one app's vocabulary.
+// ES: Cada aplicación debe poder reemplazar los alias integrados para que el módulo no lleve vocabulario ajeno.
+test('a host supplies its own concept aliases or none', () => {
+  const none = createLessonSearcher(lessons, { concepts: {} });
+  assert.equal(none.search('real data').status, 'clarify');
+  const own = createLessonSearcher(lessons, { concepts: { 'data-folder': ['where the files live'] } });
+  const own2 = { ...publicEnglish, keywords: ['where the files live'] };
+  const result = createLessonSearcher([own2], { concepts: { 'data-folder': ['where the files live'] } }).search('Tell me where the files live');
+  assert.equal(result.status, 'match');
+  assert.equal(own.search('where the files live').status, 'clarify');
+});
+
+// EN: Bad alias tables are integration errors, not silent no-ops.
+// ES: Una tabla de alias inválida es un error de integración, no se ignora.
+test('invalid concept tables raise TypeError', () => {
+  for (const bad of [null, [], { x: 'text' }, { x: [''] }, { 'Bad Key': ['a b'] }, { x: [3] }]) {
+    assert.throws(() => createLessonSearcher(lessons, { concepts: bad }), TypeError, JSON.stringify(bad));
+  }
+});
+
+// EN: Omitting the option keeps the documented default behavior.
+// ES: Si se omite la opción, se conserva el comportamiento predeterminado documentado.
+test('default aliases still apply when concepts is omitted', () => {
+  assert.equal(createLessonSearcher(lessons).search('real data').status, 'match');
+});
