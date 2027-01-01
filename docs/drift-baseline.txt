@@ -1,0 +1,1 @@
+# Old debt of the drift gate: <mark> <kind> <path>, one line per fault known on the first day. Lines only leave.
